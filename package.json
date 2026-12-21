@@ -54,7 +54,7 @@
     "lucide-react": "^0.468.0",
     "mssql": "^12.7.2",
     "nodemailer": "^10.0.13",
-    "papaparse": "^5.5.2",
+    "papaparse": "^5.7.1",
     "pg": "^8.23.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
